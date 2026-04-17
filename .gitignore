@@ -1,0 +1,26 @@
+# Dossiers de dépendances
+vendor/
+node_modules/
+
+# Fichiers d'environnement et de configuration locaux
+config.php
+.env
+
+# Fichiers de logs
+*.log
+mysql_error.log
+
+# Fichiers temporaires ou générés
+*.pdf
+tmp/
+temp/
+
+# Fichiers de l'IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
